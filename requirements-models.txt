@@ -1,0 +1,9 @@
+-r requirements.txt
+torchvision>=0.19
+open-clip-torch>=2.26,<4
+transformers>=4.55,<5
+pycocotools>=2.0.8
+Pillow>=10
+sentencepiece>=0.2
+tqdm>=4.66
+git+https://github.com/openai/CLIP.git
